@@ -1,4 +1,4 @@
-Sou usuário Linux desde 1999, quando conheci a distribuição Debian e usava o impressionante (na época) Window Maker como gerenciador gráfico.
-Desde então, passei por várias distribuições e normalmente opto por utilizar a distribuição Debian novamente.
-Porém resolvi testar o Arch Linux e fiquei surpreso com a robustez e gerenciamento simplificado, embora ainda seja inferior ao Debian neste aspecto, mas trata-se de opinião pessoal e não precisamos gerar discussões calorosas a esse respeito.
-Neste momento (15/abril/2021), uso Gnome 40 e deixo aqui minhas experiências e resultados na instalação da versão Garuda do Arch Linux em meu iMac 2011, de 21.5".
+I have been a Linux user since 1999, when I first got to know the Debian distribution and used the impressive (at the time) Window Maker as a graphical manager.
+Since then, I have gone through several distributions and usually choose to use the Debian distribution again.
+However, I decided to test Arch Linux and I was surprised by the robustness and simplified management, although it is still inferior to Debian in this respect, but it is a personal opinion and we do not need to generate heated discussions about it.
+At this time (15 / April / 2021), I use Gnome 40 and I leave here my experiences and results when installing the Garuda version of Arch Linux on my 21.5 "iMac 2011.
