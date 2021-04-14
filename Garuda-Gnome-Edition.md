@@ -1,1 +1,4 @@
-Bla
+Sou usuário Linux desde 1999, quando conheci a distribuição Debian e usava o impressionante (na época) Window Maker como gerenciador gráfico.
+Desde então, passei por várias distribuições e normalmente opto por utilizar a distribuição Debian novamente.
+Porém resolvi testar o Arch Linux e fiquei surpreso com a robustez e gerenciamento simplificado, embora ainda seja inferior ao Debian neste aspecto, mas trata-se de opinião pessoal e não precisamos gerar discussões calorosas a esse respeito.
+Neste momento (15/abril/2021), uso Gnome 40 e deixo aqui minhas experiências e resultados na instalação da versão Garuda do Arch Linux em meu iMac 2011, de 21.5".
