@@ -3,5 +3,6 @@ I have been a teacher for over 30 years and several friends are also from the sa
 There are many programs that aim to draw on a screen on a computer and transmit that screen to students remotely. Among all those that I tested two stood out a lot and that's why I present you here and as soon as I finish the instructional videos and the audiences for everyone and thus share my ideas with other teachers.
 
 **Jamboard**
+
 A very good program for you to draw on a screen and share it with students is a Google tool called Jamboard. This application allows you to write using the mouse as an input device, or a tablet or a very interesting alternative that uses one of the outstanding features of the suite called Google Workspace. This is about remote file synchronization.
 Consider the scenario in which the teacher has, for example, a tablet and a computer and these two devices connect to the internet. When they open the same file using Jamboard, writing on the tablet is automatically synchronized with the file that appears on the computer and, using any transmission tool, the teacher can share the computer screen with his students in a very simple way. He can write on the tablet and students see what he wrote on the screen on each of the devices they use to follow lessons.
