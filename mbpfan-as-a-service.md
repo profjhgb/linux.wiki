@@ -1,3 +1,3 @@
 This is a crucial piece of software in my system: there is no built-in app for fan speed controlling in my iMac 2011.
 
-Defining mbpfan as a service, all fans are controlled in boot time, as shown [here](https://github.com/gaul/mbpfan#starting-at-boot).
+Defining mbpfan as a service, all fans are controlled in boot time, as shown [here](https://github.com/gaul/mbpfan#starting-at-boot). You can find a PDF from the original post [here](https://github.com/profjhgb/linux/blob/main/gaul_mbpfan_%20A%20simple%20daemon%20to%20control%20fan%20speed%20on%20all%20Macbook_Macbook%20Pros%20(probably%20all%20Apple%20computers)%20for%20Linux%203.x.x.pdf).
